@@ -1,0 +1,32 @@
+###############
+## 
+####
+
+GPU: [0]
+
+VERBOSE: True
+
+MODEL:
+  MODE: 'Denoising'
+  SESSION: 'SGNet'
+
+# Optimization arguments.
+OPTIM:
+  BATCH_SIZE: 16
+  NUM_EPOCHS: 20
+  # NEPOCH_DECAY: [10]
+  LR_INITIAL: 1e-3
+  LR_MIN: 1e-6
+  # BETA1: 0.9
+
+TRAINING:
+  VAL_AFTER_EVERY: 1
+  RESUME: False
+  TRAIN_PS: 224
+  VAL_PS: 256
+  TRAIN_DIR: r'D:\desktop\dataset\images_224' # path to training data
+  NOISE_DIR: r'D:\desktop\dataset\noise_25'
+  HEAT_DIR: r'D:\desktop\dataset\heatmap_1000\VGG16_lrp_gray'
+  VAL_DIR: './Datasets/SIDD/val'     # path to validation data
+  SAVE_DIR: './checkpoints'          # path to save models and images
+  # SAVE_IMAGES: False
